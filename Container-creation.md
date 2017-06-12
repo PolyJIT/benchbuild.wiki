@@ -39,3 +39,8 @@ Most options are quite self-explanatory, below are 2 special parameters that req
 
 PolyJIT requires ``boost-thread`` and ``boost-system``. If you plan to use regular projects in cojunction with the gentoo projects. You need to make sure that the versions match in both the host system and the container, or you end up getting symbol errors. This goes for any other dependency you might add through mounts.
 The PolyJIT strategy is configurable, such that you can configure the packages that are required inside the container.
+
+## Example
+
+Create a PolyJIT-compatible container can be achieved as follows:
+    ``container create -S polyjit``
